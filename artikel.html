@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Artikel & Informasi</title>
+
+<link rel="stylesheet" href="static/css/style.css">
+
+<style>
+/* ===========================
+   ARTIKEL PAGE
+=========================== */
+
+body{
+  background:#f9f9f9;
+  margin:0;
+  font-family:Arial, sans-serif;
+}
+
+/* HERO */
+.artikel-hero{
+  background:url("static/images/hero.jpg") center/cover no-repeat;
+  height:35vh;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:#fff;
+}
+
+.artikel-hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(
+    180deg,
+    rgba(255,122,0,0.75),
+    rgba(0,0,0,0.7)
+  );
+}
+
+.artikel-hero h1{
+  position:relative;
+  z-index:2;
+  font-size:34px;
+}
+
+/* WRAPPER */
+.artikel-wrapper{
+  max-width:900px;
+  margin:auto;
+  padding:40px 20px;
+}
+
+/* LIST JUDUL */
+.artikel-list{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 5px 20px rgba(0,0,0,.08);
+  margin-bottom:30px;
+}
+
+.artikel-list h2{
+  margin-bottom:15px;
+}
+
+.artikel-list a{
+  display:block;
+  padding:10px 12px;
+  border-bottom:1px solid #eee;
+  color:#ff8c00;
+  text-decoration:none;
+  font-weight:500;
+}
+
+.artikel-list a:hover{
+  background:#fff5e6;
+}
+
+/* ARTIKEL ITEM */
+.artikel-item{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 5px 20px rgba(0,0,0,.08);
+  margin-bottom:30px;
+}
+
+.artikel-item h2{
+  color:#ff8c00;
+  margin-bottom:12px;
+}
+
+.artikel-item p{
+  line-height:1.8;
+  margin-bottom:12px;
+  color:#333;
+}
+
+/* BACK HOME */
+.back-home{
+  text-align:center;
+  margin-top:40px;
+}
+
+.back-home a{
+  background:#ff8c00;
+  color:white;
+  padding:12px 28px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.back-home a:hover{
+  opacity:.85;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+  .artikel-hero{
+    height:30vh;
+  }
+
+  .artikel-hero h1{
+    font-size:24px;
+    padding:0 10px;
+  }
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- HERO -->
+<section class="artikel-hero">
+  <h1>Artikel & Informasi</h1>
+</section>
+
+<!-- CONTENT -->
+<div class="artikel-wrapper">
+
+<!-- DAFTAR -->
+<div class="artikel-list">
+  <h2>Daftar Artikel</h2>
+    <a href="artikel-manfaat.html">Manfaat Umrah Bagi Kehidupan</a>
+    <a href="artikel-tips.html">Tips Persiapan Umrah</a>
+    <a href="artikel-haji.html">Keutamaan Haji</a>
+</div>
+
+<!-- DAFTAR INFO-->
+<div class="artikel-list">
+  <h2>Daftar Informasi</h2>
+    <a href="tentang.html">Tentang Kurma Travel</a>
+    <a href="syarat.html">Syarat & Ketentuan Umrah</a>
+</div>
+
+<!-- BACK -->
+<div class="back-home">
+  <a href="index.html">⬅ Kembali ke Home</a>
+</div>
+
+</div>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const mobileMenu = document.getElementById("mobileMenu");
+
+menuBtn.addEventListener("click", ()=>{
+  mobileMenu.classList.toggle("show");
+});
+</script>
+
+
+</body>
+</html>

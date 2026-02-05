@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paket Umrah & Haji - Kurma Travel</title>
+
+<link rel="stylesheet" href="static/css/style.css">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+<div class="container nav-flex">
+
+<div class="hamburger" id="hamburger">☰</button>
+  <span class="menu-text">MENU</span>
+</div>
+
+<div class="logo">
+<img src="static/images/logo.png">
+<span>KURMA TRAVEL</span>
+</div>
+
+    <nav id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="paket.html" class="active">Paket Umroh & Haji</a>
+      <a href="galeri.html">Galeri</a>
+      <a href="staf.html">Staf</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+
+    <a class="btn-wa" onclick="openWA('Halo Kurma Travel, saya mau konsultasi paket umrah')">
+      Chat WhatsApp
+    </a>
+
+  </div>
+</header>
+
+<!-- HEADER -->
+<section class="hero"
+style="background-image:url('static/images/hero.jpg'); height:40vh;">
+
+  <div class="overlay"></div>
+
+  <div class="container hero-content">
+    <h1>Paket Umrah & Haji</h1>
+    <p>Daftar paket terbaik dari Kurma Travel 2026</p>
+  </div>
+
+</section>
+
+<!-- UMRAH -->
+<section class="section">
+  <div class="container">
+
+    <h2>Paket Umrah</h2>
+
+    <div class="grid-3">
+
+      <div class="card">
+        <h3>Umrah Awal Musim 2026</h3>
+        <p class="price">Rp 27.500.000</p>
+        <p>9 Hari • Hotel 3*</p>
+
+        <a class="btn-primary"
+           onclick="openWA('Saya mau daftar Umrah Awal Musim 2026')">
+           Daftar Sekarang
+        </a>
+      </div>
+
+      <div class="card">
+        <h3>Umrah Regular + Thoif</h3>
+        <p class="price">Rp 29.500.000</p>
+        <p>12 Hari • Hotel 4*</p>
+
+        <a class="btn-primary"
+           onclick="openWA('Saya mau daftar Umrah Regular + Thoif')">
+           Daftar Sekarang
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- HAJI -->
+<section class="section alt">
+  <div class="container">
+
+    <h2>Paket Haji</h2>
+
+    <div class="grid-3">
+
+      <div class="card">
+        <h3>Haji Khusus</h3>
+        <p class="price">Segera Hadir</p>
+
+        <a class="btn-primary"
+           onclick="openWA('Saya mau info Paket Haji Khusus')">
+           Tanya Info
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 Kurma Travel
+</footer>
+
+<!-- MODAL WA -->
+<div id="waModal" class="wa-modal">
+  <div class="wa-box">
+    <h3>Pilih Admin WhatsApp</h3>
+
+    <a id="wa1" target="_blank">Chat WA 1</a>
+    <a id="wa2" target="_blank">Chat WA 2</a>
+    <a id="wa3" target="_blank">Chat WA 3</a>
+
+    <button onclick="closeWA()">Tutup</button>
+  </div>
+</div>
+
+<script>
+const WA1 = "6281280803429";
+const WA2 = "6283875613645";
+const WA3 = "6287776042572";
+
+function openWA(text){
+  const pesan = encodeURIComponent(text);
+
+  document.getElementById("wa1").href =
+    "https://wa.me/" + WA1 + "?text=" + pesan;
+  document.getElementById("wa2").href =
+    "https://wa.me/" + WA2 + "?text=" + pesan;
+  document.getElementById("wa3").href =
+    "https://wa.me/" + WA3 + "?text=" + pesan;
+
+  document.getElementById("waModal").style.display = "flex";
+}
+
+function closeWA(){
+  document.getElementById("waModal").style.display = "none";
+}
+</script>
+
+<script>
+const reveals = document.querySelectorAll(".reveal");
+
+window.addEventListener("scroll", function(){
+  for(let i=0;i<reveals.length;i++){
+    const winHeight = window.innerHeight;
+    const top = reveals[i].getBoundingClientRect().top;
+
+    if(top < winHeight - 100){
+      reveals[i].classList.add("active");
+    }
+  }
+});
+</script>
+
+<!-- FLOATING WHATSAPP -->
+<div class="wa-float" id="waFloat"
+     onclick="openWA('Halo Kurma Travel, saya mau konsultasi')">
+
+  <span class="wa-tooltip">Chat Kami</span>
+
+  <!-- WHATSAPP SVG -->
+  <svg viewBox="0 0 32 32" width="30" height="30" fill="white">
+    <path d="M16 2.9c-7.2 0-13.1 5.9-13.1 13.1
+    0 2.3.6 4.6 1.8 6.6L3 29l6.5-1.7
+    c2 1.1 4.2 1.7 6.5 1.7
+    7.2 0 13.1-5.9 13.1-13.1
+    S23.2 2.9 16 2.9zm0 23.8
+    c-2.1 0-4.1-.6-5.9-1.7l-.4-.2-3.9 1
+    1-3.8-.2-.4c-1.1-1.8-1.7-3.8-1.7-5.9
+    0-6.1 5-11.1 11.1-11.1
+    6.1 0 11.1 5 11.1 11.1
+    0 6.1-5 11.1-11.1 11.1zm6.1-8.4
+    c-.3-.1-1.8-.9-2.1-1
+    -.3-.1-.5-.1-.7.1
+    -.2.3-.8 1-.9 1.2
+    -.2.2-.3.2-.6.1
+    -.3-.1-1.3-.5-2.4-1.6
+    -.9-.8-1.5-1.8-1.7-2.1
+    -.2-.3 0-.5.1-.6
+    .1-.1.3-.3.4-.4
+    .1-.1.2-.3.3-.5
+    .1-.2 0-.4-.1-.6
+    -.1-.1-.7-1.7-.9-2.3
+    -.2-.6-.5-.5-.7-.5
+    -.2 0-.4 0-.6 0
+    -.2 0-.6.1-.9.4
+    -.3.3-1.2 1.1-1.2 2.8
+    0 1.7 1.2 3.3 1.4 3.5
+    .2.2 2.4 3.7 5.8 5
+    .8.3 1.4.5 1.9.6
+    .8.1 1.5.1 2.1 0
+    .6-.1 1.8-.7 2-1.4
+    .2-.7.2-1.3.1-1.4
+    -.1-.1-.3-.2-.6-.3z"/>
+  </svg>
+
+</div>
+
+<script>
+const waFloat = document.getElementById("waFloat");
+
+window.addEventListener("scroll", function(){
+  if(window.scrollY > 300){
+    waFloat.classList.add("show");
+  }else{
+    waFloat.classList.remove("show");
+  }
+});
+</script>
+
+<script>
+const slides = document.querySelector(".slides");
+const images = document.querySelectorAll(".slides img");
+const prev = document.querySelector(".prev");
+const next = document.querySelector(".next");
+
+let index = 0;
+
+function showSlide(){
+  slides.style.transform = "translateX(" + (-index * 100) + "%)";
+}
+
+next.addEventListener("click", ()=>{
+  index++;
+  if(index >= images.length) index = 0;
+  showSlide();
+});
+
+prev.addEventListener("click", ()=>{
+  index--;
+  if(index < 0) index = images.length-1;
+  showSlide();
+});
+
+// Auto slide
+setInterval(()=>{
+  index++;
+  if(index >= images.length) index = 0;
+  showSlide();
+}, 4000);
+</script>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+  <img id="lightbox-img">
+</div>
+
+<script>
+function openLightbox(src){
+  document.getElementById("lightbox-img").src = src;
+  document.getElementById("lightbox").style.display = "flex";
+}
+
+function closeLightbox(){
+  document.getElementById("lightbox").style.display = "none";
+}
+</script>
+
+<script>
+const hamburger = document.getElementById("hamburger");
+const navMenu = document.getElementById("navMenu");
+
+hamburger.addEventListener("click", ()=>{
+  navMenu.classList.toggle("show");
+});
+</script>
+
+</script>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const mobileMenu = document.getElementById("mobileMenu");
+
+menuBtn.addEventListener("click", ()=>{
+  mobileMenu.classList.toggle("show");
+});
+</script>
+
+
+</body>
+</html>

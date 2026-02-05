@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kurma Travel - Umrah & Haji</title>
+
+<link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+<div class="container nav-flex">
+
+<div class="hamburger" id="hamburger">☰</button>
+  <span class="menu-text">MENU</span>
+</div>
+
+<div class="logo">
+<img src="static/images/logo.png">
+<span>KURMA TRAVEL</span>
+</div>
+
+
+<nav id="navMenu">
+<a href="index.html" class="active">Home</a>
+<a href="paket.html">Paket Umroh & Haji</a>
+<a href="galeri.html">Galeri</a>
+<a href="staf.html">Staf</a>
+<a href="kontak.html">Kontak</a>
+</nav>
+
+<a class="btn-wa"
+onclick="openWA('Halo Kurma Travel, saya mau konsultasi paket umrah/haji yang tersedia')">
+Chat WhatsApp
+</a>
+
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero"
+style="background-image:url('static/images/hero.jpg');">
+
+<div class="overlay"></div>
+
+<div class="container hero-content">
+
+<h1>Selamat Datang di Kurma Travel</h1>
+<p>Mitra terpercaya untuk perjalanan Umrah, Haji dan Muslim Trip Anda.</p>
+
+<div class="hero-btn">
+<a href="paket.html" class="btn-primary">Lihat Paket</a>
+
+<a onclick="openWA('Halo Kurma Travel, saya mau konsultasi paket umrah/haji yang tersedia')" 
+class="btn-outline">
+Konsultasi
+</a>
+
+<a href="artikel.html" class="btn-primary">
+Artikel & Informasi
+</a>
+</div>
+
+
+
+<!-- SOSIAL MEDIA -->
+<div class="follow-text">Follow Us</div>
+
+<div class="hero-social">
+
+<div class="hero-social">
+  
+
+<!-- YOUTUBE -->
+<a href="https://youtube.com/@kurmatravel?si=Sw9kC5tV5JWmj6k6" target="_blank" class="social yt">
+<svg viewBox="0 0 24 24">
+<path d="M23.5 6.2s-.2-1.7-.9-2.4c-.9-.9-1.9-.9-2.4-1C16.8 2.5 12 2.5 12 2.5s-4.8 0-8.2.3c-.5.1-1.5.1-2.4 1C.7 4.5.5 6.2.5 6.2S.2 8.2.2 10.1v1.8c0 1.9.3 3.9.3 3.9s.2 1.7.9 2.4c.9.9 2.1.9 2.6 1 1.9.2 8 .3 8 .3s4.8 0 8.2-.3c.5-.1 1.5-.1 2.4-1 .7-.7.9-2.4.9-2.4s.3-2 .3-3.9v-1.8c0-1.9-.3-3.9-.3-3.9zM9.7 14.6V7.9l6.2 3.4-6.2 3.3z"/>
+</svg>
+</a>
+
+<!-- FACEBOOK -->
+<a href="https://www.facebook.com/share/1ZYG4z8kMq/" target="_blank" class="social fb">
+<svg viewBox="0 0 24 24">
+<path d="M22 12a10 10 0 1 0-11.6 9.9v-7h-2.3V12h2.3V9.8c0-2.3 1.4-3.6 3.5-3.6 1 0 2 .1 2 .1v2.2h-1.1c-1.1 0-1.4.7-1.4 1.3V12h2.4l-.4 2.9h-2v7A10 10 0 0 0 22 12"/>
+</svg>
+</a>
+
+<!-- INSTAGRAM -->
+<a href="https://www.instagram.com/kurma_travel" target="_blank" class="social ig">
+<svg viewBox="0 0 24 24">
+<path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm10 2H7a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm-5 3a5 5 0 1 1 0 10a5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6a3 3 0 0 0 0-6zm5.2-2.1a1.1 1.1 0 1 1-2.2 0a1.1 1.1 0 0 1 2.2 0z"/>
+</svg>
+</a>
+
+<!-- TIKTOK -->
+<a href="https://www.tiktok.com/@kurmatravelpusat" target="_blank" class="social tt">
+<svg viewBox="0 0 24 24">
+<path d="M12.6 2h3.1c.2 1.4 1 2.7 2.2 3.5 1 .7 2.1 1.1 3.3 1.2v3.1c-1.7 0-3.3-.5-4.7-1.4v7.2a6.2 6.2 0 1 1-6.2-6.2c.4 0 .8 0 1.1.1v3.2a2.9 2.9 0 1 0 2 2.8V2z"/>
+</svg>
+</a>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PAKET -->
+<section class="section">
+<div class="container">
+<h2>Paket Umrah 2026</h2>
+
+<div class="grid-3">
+
+<div class="card">
+<h3>Umrah Awal Musim 2026</h3>
+<p class="price">Rp 27.500.000</p>
+<p>9 Hari • Hotel 3*</p>
+<a class="btn-primary" onclick="openWA('Saya mau daftar Umrah Awal Musim 2026')">
+Daftar Sekarang
+</a>
+</div>
+
+<div class="card">
+<h3>Umrah Regular + Thoif</h3>
+<p class="price">Rp 29.500.000</p>
+<p>12 Hari • Hotel 4*</p>
+<a class="btn-primary" onclick="openWA('Saya mau daftar Umrah Regular + Thoif')">
+Daftar Sekarang
+</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- HAJI -->
+<section class="section alt">
+<div class="container">
+<h2>Paket Haji 2026</h2>
+
+<div class="grid-3">
+<div class="card">
+<h3>Haji Khusus</h3>
+<p class="price">Segera Hadir</p>
+<a class="btn-primary" onclick="openWA('Saya mau info Paket Haji Khusus')">
+Tanya Info
+</a>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- GALERI -->
+<section class="section">
+<div class="container">
+<h2>Cuplikan Galeri</h2>
+
+<div class="slider">
+<div class="slides"></div>
+<button class="prev">❮</button>
+<button class="next">❯</button>
+</div>
+
+</div>
+</section>
+
+<!-- KEUNGGULAN -->
+<section class="section alt">
+<div class="container">
+<h2>Kenapa Kurma Travel?</h2>
+
+<div class="grid-4">
+<div class="icon-card">✈️ Tiket PP</div>
+<div class="icon-card">🛂 Visa Umrah</div>
+<div class="icon-card">🧳 Bagasi 30kg</div>
+<div class="icon-card">🕌 Manasik</div>
+<div class="icon-card">💧 Zamzam 5L</div>
+<div class="icon-card">🤝 Handling</div>
+<div class="icon-card">🧑‍🏫 Pembimbing Amanah Sesuai Sunnah</div>
+<div class="icon-card">🎒 Perlengkapan Umrah</div>
+<div class="icon-card">🏨 Hotel Nyaman</div>
+<div class="icon-card">✅ Jaminan Pasti Berangkat</div>
+<div class="icon-card">🏅Izin Kemenag No U.429 Tahun 2021</div>
+<div class="icon-card">🏅Izin PIHK : 91204037426320002</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<footer>© 2026 Kurma Travel</footer>
+
+<!-- MODAL WA -->
+<div id="waModal" class="wa-modal">
+<div class="wa-box">
+<h3>Pilih Admin WhatsApp</h3>
+<a id="wa1" target="_blank">Chat WA 1</a>
+<a id="wa2" target="_blank">Chat WA 2</a>
+<a id="wa3" target="_blank">Chat WA 3</a>
+<button onclick="closeWA()">Tutup</button>
+</div>
+</div>
+
+<!-- FLOATING WA -->
+<div class="wa-float" id="waFloat"
+onclick="openWA('Halo Kurma Travel, saya mau konsultasi terkait paket umrah/haji yang tersedia')">
+
+<!-- WHATSAPP ICON -->
+<svg viewBox="0 0 32 32" width="26" height="26" fill="white">
+<path d="M16 2.9c-7.2 0-13.1 5.9-13.1 13.1
+0 2.3.6 4.6 1.8 6.6L3 29l6.5-1.7
+c2 1.1 4.2 1.7 6.5 1.7
+7.2 0 13.1-5.9 13.1-13.1
+S23.2 2.9 16 2.9zm0 23.8
+c-2.1 0-4.1-.6-5.9-1.7l-.4-.2-3.9 1
+1-3.8-.2-.4c-1.1-1.8-1.7-3.8-1.7-5.9
+0-6.1 5-11.1 11.1-11.1
+6.1 0 11.1 5 11.1 11.1
+0 6.1-5 11.1-11.1 11.1zm6.1-8.4
+c-.3-.1-1.8-.9-2.1-1
+-.3-.1-.5-.1-.7.1
+-.2.3-.8 1-.9 1.2
+-.2.2-.3.2-.6.1
+-.3-.1-1.3-.5-2.4-1.6
+-.9-.8-1.5-1.8-1.7-2.1
+-.2-.3 0-.5.1-.6
+.1-.1.3-.3.4-.4
+.1-.1.2-.3.3-.5
+.1-.2 0-.4-.1-.6
+-.1-.1-.7-1.7-.9-2.3
+-.2-.6-.5-.5-.7-.5
+-.2 0-.4 0-.6 0
+-.2 0-.6.1-.9.4
+-.3.3-1.2 1.1-1.2 2.8
+0 1.7 1.2 3.3 1.4 3.5
+.2.2 2.4 3.7 5.8 5
+.8.3 1.4.5 1.9.6
+.8.1 1.5.1 2.1 0
+.6-.1 1.8-.7 2-1.4
+.2-.7.2-1.3.1-1.4
+-.1-.1-.3-.2-.6-.3z"/>
+</svg>
+
+</div>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+<img id="lightbox-img">
+</div>
+
+<!-- SCRIPT -->
+
+<script>
+const WA1="6281280803429";
+const WA2="6283875613645";
+const WA3="6287776042572";
+
+function openWA(text){
+let msg=encodeURIComponent(text);
+wa1.href="https://wa.me/"+WA1+"?text="+msg;
+wa2.href="https://wa.me/"+WA2+"?text="+msg;
+wa3.href="https://wa.me/"+WA3+"?text="+msg;
+waModal.style.display="flex";
+}
+function closeWA(){
+waModal.style.display="none";
+}
+</script>
+
+<script>
+const slidesGallery=document.querySelector(".slides");
+for(let i=1;i<=150;i++){
+let img=document.createElement("img");
+img.src=`static/images/gallery/gallery${i}.jpg`;
+img.onclick=()=>openLightbox(img.src);
+slidesGallery.appendChild(img);
+}
+</script>
+
+<script>
+function openLightbox(src){
+lightboxImg.src=src;
+lightbox.style.display="flex";
+}
+function closeLightbox(){
+lightbox.style.display="none";
+}
+</script>
+
+<script>
+const hamburger=document.getElementById("hamburger");
+const navMenu=document.getElementById("navMenu");
+hamburger.onclick=()=>navMenu.classList.toggle("show");
+</script>
+
+<script>
+const waFloat=document.getElementById("waFloat");
+window.addEventListener("scroll",()=>{
+if(window.scrollY>300) waFloat.classList.add("show");
+else waFloat.classList.remove("show");
+});
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded",function(){
+
+const slider = document.querySelector(".slider");
+const slides = document.querySelector(".slides");
+const prev   = document.querySelector(".prev");
+const next   = document.querySelector(".next");
+
+let index = 0;
+
+function slideWidth(){
+  return slides.children[0].offsetWidth + 15; // termasuk gap
+}
+
+function maxIndex(){
+  return Math.ceil(
+    (slides.scrollWidth - slider.clientWidth) / slideWidth()
+  );
+}
+
+function update(){
+  slides.style.transform =
+    `translateX(-${index * slideWidth()}px)`;
+}
+
+// NEXT
+next.addEventListener("click",()=>{
+  if(index < maxIndex()){
+    index++;
+  }else{
+    index = 0;   // balik ke awal
+  }
+  update();
+});
+
+// PREV
+prev.addEventListener("click",()=>{
+  if(index > 0){
+    index--;
+  }else{
+    index = maxIndex(); // lompat ke akhir
+  }
+  update();
+});
+
+// AUTO SLIDE
+setInterval(()=>{
+  if(index < maxIndex()){
+    index++;
+  }else{
+    index = 0;
+  }
+  update();
+},4000);
+
+});
+</script>
+
+<script>
+const reveals = document.querySelectorAll(".reveal");
+
+function revealOnScroll(){
+  reveals.forEach(el=>{
+    const top = el.getBoundingClientRect().top;
+    const win = window.innerHeight;
+    if(top < win - 100){
+      el.classList.add("active");
+    }
+  });
+}
+
+window.addEventListener("scroll", revealOnScroll);
+revealOnScroll();
+</script>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const mobileMenu = document.getElementById("mobileMenu");
+
+menuBtn.addEventListener("click", ()=>{
+  mobileMenu.classList.toggle("show");
+});
+</script>
+
+
+</body>
+</html>

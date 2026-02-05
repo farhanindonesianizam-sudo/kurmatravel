@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galeri - Kurma Travel</title>
+
+<link rel="stylesheet" href="static/css/style.css">
+
+<style>
+/* GRID GALERI */
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(200px,1fr));
+  gap:15px;
+}
+
+.gallery-grid img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+  border-radius:10px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.gallery-grid img:hover{
+  transform:scale(1.05);
+}
+
+/* LIGHTBOX */
+.lightbox{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.85);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  z-index:9999;
+}
+
+.lightbox img{
+  max-width:90%;
+  max-height:90%;
+  border-radius:10px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+<div class="container nav-flex">
+
+<div class="hamburger" id="hamburger">☰</button>
+  <span class="menu-text">MENU</span>
+</div>
+
+<div class="logo">
+<img src="static/images/logo.png">
+<span>KURMA TRAVEL</span>
+</div>
+
+<nav id="navMenu">
+<a href="index.html">Home</a>
+<a href="paket.html">Paket Umroh & Haji</a>
+<a href="galeri.html" class="active">Galeri</a>
+<a href="staf.html">Staf</a>
+<a href="kontak.html">Kontak</a>
+</nav>
+
+<a class="btn-wa"
+onclick="openWA('Halo Kurma Travel, saya mau konsultasi paket umrah')">
+Chat WhatsApp
+</a>
+
+</div>
+</header>
+
+<!-- HEADER -->
+<section class="hero"
+style="background-image:url('static/images/hero.jpg'); height:40vh;">
+<div class="overlay"></div>
+
+<div class="container hero-content">
+<h1>Galeri Dokumentasi</h1>
+<p>Dokumentasi perjalanan jamaah Kurma Travel</p>
+</div>
+</section>
+
+<!-- GALERI -->
+<section class="section">
+<div class="container">
+
+<div class="gallery-grid" id="gallery"></div>
+
+</div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+<img id="lightbox-img">
+</div>
+
+<footer>
+© 2026 Kurma Travel
+</footer>
+
+<!-- SCRIPT -->
+
+<script>
+function openLightbox(src){
+document.getElementById("lightbox-img").src = src;
+document.getElementById("lightbox").style.display="flex";
+}
+
+function closeLightbox(){
+document.getElementById("lightbox").style.display="none";
+}
+</script>
+
+<script>
+const hamburger=document.getElementById("hamburger");
+const navMenu=document.getElementById("navMenu");
+
+hamburger.onclick=()=>navMenu.classList.toggle("show");
+</script>
+
+<script>
+const gallery=document.getElementById("gallery");
+
+// JUMLAH FOTO
+const totalImages=224;
+
+// generate gallery1.jpg - gallery200.jpg
+for(let i=1;i<=totalImages;i++){
+const img=document.createElement("img");
+img.src=`static/images/gallery/gallery${i}.jpg`;
+img.onclick=()=>openLightbox(img.src);
+gallery.appendChild(img);
+}
+</script>
+
+<script>
+const reveals = document.querySelectorAll(".reveal");
+
+function revealOnScroll(){
+  reveals.forEach(el=>{
+    const top = el.getBoundingClientRect().top;
+    const win = window.innerHeight;
+    if(top < win - 100){
+      el.classList.add("active");
+    }
+  });
+}
+
+window.addEventListener("scroll", revealOnScroll);
+revealOnScroll();
+</script>
+
+</script>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const mobileMenu = document.getElementById("mobileMenu");
+
+menuBtn.addEventListener("click", ()=>{
+  mobileMenu.classList.toggle("show");
+});
+</script>
+
+
+</body>
+</html>
